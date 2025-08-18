@@ -20,10 +20,10 @@ Welcome to my GitHub profile! I'm passionate about technology, coding, and solvi
 
 ## 🛠️ Tech Stack
 
-- **Languages**: [e.g., Python, JavaScript, etc.]
-- **Frameworks**: [e.g., React, Django, etc.]
-- **Tools**: [e.g., Git, Docker, etc.]
-- **Specializations**: [e.g., Frontend Development, Cloud Computing, etc.]
+- **Languages**: Python, JavaScript
+- **Frameworks**: React, Django, Nextjs
+- **Tools**: Git, Docker,VS Code, Cursor
+- **Specializations**: Frontend Development, Cloud Computing,
 
 ---
 
