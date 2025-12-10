@@ -36,7 +36,7 @@ Welcome to my GitHub profile! I'm passionate about technology, coding, and solvi
 ## 🌐 Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/your-profile)
-- [Twitter](https://twitter.com/your-handle)
+- [Twitter](https://x.com/Ebiowei1999)
 - [Personal Website/Portfolio](https://portfolio-ilui.vercel.app)
 
 Feel free to explore my repositories and reach out for collaborations or discussions. Let’s build something amazing together! 🚀
