@@ -1,4 +1,4 @@
-# Hi there, I'm Joseph Ambakederimo 👋
+# Hi there, I'm Ebiowei Joseph Ambakederimo 👋
 
 Welcome to my GitHub profile! I'm passionate about technology, coding, and solving real-world problems with innovative software solutions. Here’s a little about me:
 
@@ -29,7 +29,7 @@ Welcome to my GitHub profile! I'm passionate about technology, coding, and solvi
 
 ## 📊 GitHub Stats
 
-![Joseph's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Joseph-Ambakederimo&show_icons=true&theme=radical)
+![Ebiowei's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ebiowei-Ambakederimo&show_icons=true&theme=radical)
 
 ---
 
